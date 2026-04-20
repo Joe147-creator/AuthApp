@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SecureFlow</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>🚀 SecureFlow</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>Secure. Fast. Real-Time.</h2>
+  <p>Your modern cloud task manager</p>
+</section>
+
+<!-- AUTH -->
+<div id="authSection" class="card">
+  <h3>Login / Register</h3>
+
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="register()">Register</button>
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="appSection" class="card hidden">
+  <h3>Dashboard</h3>
+
+  <input type="text" id="taskInput" placeholder="Add task">
+  <button onclick="addTask()">Add Task</button>
+
+  <ul id="taskList"></ul>
+
+  <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<!-- JS -->
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

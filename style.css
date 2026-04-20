@@ -1,0 +1,84 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0B1220;
+    color: white;
+    text-align: center;
+    margin: 0;
+  }
+  
+  /* NAV */
+  nav {
+    padding: 20px;
+    font-weight: bold;
+    font-size: 22px;
+  }
+  
+  /* HERO */
+  .hero {
+    margin-top: 40px;
+  }
+  
+  .hero h2 {
+    font-size: 40px;
+    background: linear-gradient(to right, #3B82F6, #22C55E);
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  
+  /* CARD */
+  .card {
+    margin: 30px auto;
+    width: 300px;
+    padding: 25px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+  }
+  
+  /* INPUT */
+  input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+  }
+  
+  /* BUTTON */
+  button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    background: #3B82F6;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background: #2563EB;
+  }
+  
+  .logout {
+    background: #ef4444;
+  }
+  
+  /* TASK LIST */
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    background: rgba(255,255,255,0.1);
+    margin: 5px;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  
+  /* HIDDEN */
+  .hidden {
+    display: none;
+  }
