@@ -25,7 +25,8 @@ const firebaseConfig = {
   appId: "1:466792981675:web:6d6f3dc2bd72241f5143ee",
   measurementId: "G-9J5KPWE43Q"
 };
-
+import { initializeApp } from "firebase/app";
+const app = initializeApp(firebaseConfig);
 
 // 🚀 INIT
 const app = initializeApp(firebaseConfig);
