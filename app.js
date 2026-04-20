@@ -17,10 +17,15 @@ import {
 
 // ⚠️ REPLACE WITH YOUR FIREBASE CONFIG
 const firebaseConfig = {
-  apiKey: "YOUR_KEY",
-  authDomain: "YOUR_DOMAIN",
-  projectId: "YOUR_PROJECT_ID"
+  apiKey: "AIzaSyCl1nkJXzJ_K-fYjbw1DX3z7P9UUWLhfIA",
+  authDomain: "authapp-131bc.firebaseapp.com",
+  projectId: "authapp-131bc",
+  storageBucket: "authapp-131bc.firebasestorage.app",
+  messagingSenderId: "466792981675",
+  appId: "1:466792981675:web:6d6f3dc2bd72241f5143ee",
+  measurementId: "G-9J5KPWE43Q"
 };
+
 
 // 🚀 INIT
 const app = initializeApp(firebaseConfig);
