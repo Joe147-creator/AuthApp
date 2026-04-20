@@ -8,30 +8,8 @@ import {
   onAuthStateChanged
 } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
 
-import {
-  getFirestore,
-  collection,
-  addDoc,
-  onSnapshot
-} from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
 
 // ⚠️ REPLACE WITH YOUR FIREBASE CONFIG
-const firebaseConfig = {
-  apiKey: "AIzaSyCl1nkJXzJ_K-fYjbw1DX3z7P9UUWLhfIA",
-  authDomain: "authapp-131bc.firebaseapp.com",
-  projectId: "authapp-131bc",
-  storageBucket: "authapp-131bc.firebasestorage.app",
-  messagingSenderId: "466792981675",
-  appId: "1:466792981675:web:6d6f3dc2bd72241f5143ee",
-  measurementId: "G-9J5KPWE43Q"
-};
-import { initializeApp } from "firebase/app";
-const app = initializeApp(firebaseConfig);
-
-// 🚀 INIT
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
 
 // ✅ VALIDATION
 function validateEmail(email) {
